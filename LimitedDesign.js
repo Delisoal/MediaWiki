@@ -26,7 +26,8 @@
     filter:drop-shadow(2px 2px 6px #00ffff);
     position:absolute;
     opacity:1;
-    transition:opacity 0.2s,z-index 0s 0.2s;
+    transition:opacity 0.2s,content-visibility 0s 0.2s;
+	content-visibility:auto;
 }
         `);
         function pagesnowflake(){
@@ -41,7 +42,8 @@
                 document.body.style.background=window.getComputedStyle(document.getElementById("mw-content")).background;
                 document.body.appendChild(myimg);
                 myimg.onclick=function(){
-                    myimg.style.opacity="0";	
+                    myimg.style.opacity="0";
+					myimg.style.contentVisibility="hidden";
                 };
             }
         }
@@ -67,11 +69,11 @@
                     let marginarea=100;
                     if(window.scrollY+marginarea<elementTop&&elementTop<window.scrollY+window.innerHeight-marginarea){
                         element.style.opacity="0";
-                        element.style.zIndex="-1";
+                        element.style.contentVisibility="hidden";
                     }
                     else{
                         element.style.opacity="";
-                        element.style.zIndex="";
+                        element.style.contentVisibility="";
                     }
                 });
             }
