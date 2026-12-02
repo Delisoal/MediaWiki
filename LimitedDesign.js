@@ -26,7 +26,7 @@
     filter:drop-shadow(2px 2px 6px #00ffff);
     position:absolute;
     opacity:1;
-    transition:opacity 0.2s,content-visibility 0s 0.2s;
+    transition:opacity 0.2s,content-visibility 0.2s allow-discrete;
 	content-visibility:auto;
 }
         `);
