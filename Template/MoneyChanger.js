@@ -108,11 +108,11 @@ background-color: #dddddd;
     if (!aCount || !aYen ||!bCount || !bYen ||!targetB || !result) {
         return;
     }
-    let initialB=document.getElementById("initial-b");
-    if(initialB.textContent!=""){
-        let initial=initialB.textContent.split(":");
-        bCount.value=initial[1]?initial[0]:1;
-        bYen.value=initial[1]||initial[0];
+    let initialA=document.getElementById("initial-a");
+    if(initialA.textContent!=""){
+        let initial=initialA.textContent.split(":");
+        aCount.value=initial[1]?initial[0]:1;
+        aYen.value=initial[1]||initial[0];
     }
     const style = document.createElement("style");
     style.textContent = `
