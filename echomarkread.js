@@ -1,3 +1,5 @@
+//Created by 利用者:三重県ボール
+
 mw.loader.using(["mediawiki.api","mediawiki.util"]).then(function(){
     if(mw.config.get("wgUserGroups").indexOf("user")==-1) return;
     (function(){
