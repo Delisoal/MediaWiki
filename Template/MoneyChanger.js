@@ -1,3 +1,5 @@
+//Provided by 利用者:リュウビスイギリア連合共和王国
+
 (function(){
     const style = document.createElement("style");
     style.textContent = `
